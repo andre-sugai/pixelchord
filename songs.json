@@ -1,0 +1,13 @@
+[
+  {
+    "id": "cazuza-exagerado",
+    "titulo": "Exagerado",
+    "artista": "Cazuza / Barão Vermelho",
+    "bpm": 138.0,
+    "tom": "G",
+    "duracao": 201.74,
+    "nivel": 2,
+    "audio": "audio/exagerado.mp3",
+    "chords": "chords/cazuza-exagerado.json"
+  }
+]
